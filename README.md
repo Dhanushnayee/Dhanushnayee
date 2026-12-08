@@ -269,3 +269,270 @@ A responsive portfolio website showcasing my skills, projects, education and dev
 **Thanks for visiting my profile! 💙**
 
 </div>
+
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080D1A,35:172554,70:4C1D95,100:0891B2&text=SYNAPTIX&fontColor=FFFFFF&fontSize=65&fontAlignY=40&desc=Innovation%20%7C%20Intelligence%20%7C%20Technology&descAlignY=62&descSize=17&animation=fadeIn" width="100%" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+Intelligent+Digital+Experiences;Engineering+Innovation+Through+Technology;Transforming+Ideas+Into+Reality" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/PROJECT-SYNAPTIX-2563EB?style=for-the-badge&labelColor=080D1A" />
+<img src="https://img.shields.io/badge/STATUS-ACTIVE-22C55E?style=for-the-badge&labelColor=080D1A" />
+<img src="https://img.shields.io/badge/OPEN_SOURCE-YES-8B5CF6?style=for-the-badge&labelColor=080D1A" />
+
+<br/><br/>
+
+**A modern approach to intelligent technology and innovation.**
+
+*Explore. Build. Innovate. Evolve.*
+
+<br/>
+
+<a href="#overview">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-22D3EE?style=for-the-badge&logo=github&logoColor=080D1A" />
+</a>
+<a href="#installation">
+<img src="https://img.shields.io/badge/GET_STARTED-8B5CF6?style=for-the-badge&logo=rocket&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## ✨ PROJECT OVERVIEW
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:2563EB,50:8B5CF6,100:22D3EE" width="70%" />
+
+</div>
+
+### 🚀 About Synaptix
+
+Synaptix is a technology-driven project designed to deliver innovative solutions through modern software engineering.
+
+It focuses on creating a scalable, efficient, and user-friendly experience while combining intelligent workflows with modern development technologies.
+
+> **Our Vision:** Build meaningful technology that simplifies complex processes and creates real-world impact.
+
+### 💎 Core Highlights
+
+<table>
+<tr>
+<td width="50%">
+
+### ⚡ Innovation
+Modern engineering approaches and intelligent solutions.
+
+</td>
+<td width="50%">
+
+### 🎯 Performance
+Efficient architecture and optimized workflows.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🔐 Reliability
+Structured development and dependable systems.
+
+</td>
+<td width="50%">
+
+### 🌐 Scalability
+Designed with future expansion in mind.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## 🧩 KEY FEATURES
+
+</div>
+
+| Feature | Description |
+|---|---|
+| ⚡ Modern Interface | Clean and intuitive user experience |
+| 🧠 Intelligent Workflows | Technology-driven processing |
+| 🔐 Secure Architecture | Structured and secure application design |
+| 📊 Data Management | Organized data handling |
+| 🔄 Scalable Design | Extensible project architecture |
+| 🚀 Performance | Optimized application experience |
+
+---
+
+<div align="center">
+
+## 🛠️ TECHNOLOGY STACK
+
+<img src="https://skillicons.dev/icons?i=python,django,react,js,html,css,postgres,mysql,git,github,vscode&perline=6&theme=dark" />
+
+<br/><br/>
+
+**Development Ecosystem**
+
+<img src="https://img.shields.io/badge/Frontend-Modern%20UI-2563EB?style=flat-square" />
+<img src="https://img.shields.io/badge/Backend-Scalable%20APIs-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/Database-Data%20Management-0891B2?style=flat-square" />
+<img src="https://img.shields.io/badge/Tools-Developer%20Workflow-22C55E?style=flat-square" />
+
+</div>
+
+---
+
+## 🏗️ SYSTEM ARCHITECTURE
+
+```mermaid
+flowchart TD
+    A["👤 User"] --> B["🌐 User Interface"]
+    B --> C["⚙️ Application Layer"]
+    C --> D["🧠 Core Processing"]
+    D --> E["🗄️ Database"]
+    D --> F["🔌 External Services"]
+    E --> G["📊 Results"]
+    F --> G
+    G --> B
+
+    style A fill:#172554,stroke:#3B82F6,color:#fff
+    style B fill:#172554,stroke:#2563EB,color:#fff
+    style C fill:#312E81,stroke:#8B5CF6,color:#fff
+    style D fill:#4C1D95,stroke:#A78BFA,color:#fff
+    style E fill:#164E63,stroke:#22D3EE,color:#fff
+    style F fill:#164E63,stroke:#22D3EE,color:#fff
+    style G fill:#14532D,stroke:#22C55E,color:#fff
+```
+
+---
+
+<div align="center">
+
+## 📸 PROJECT SHOWCASE
+
+*Visual preview of the Synaptix application*
+
+</div>
+
+<!-- Replace these image paths with actual repository screenshots -->
+
+<div align="center">
+
+| Main Interface | Dashboard |
+|:---:|:---:|
+| ![Main UI](screenshots/home.png) | ![Dashboard](screenshots/dashboard.png) |
+
+</div>
+
+---
+
+## ⚙️ INSTALLATION
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/Synaptix.git
+```
+
+### 2. Navigate to Project
+
+```bash
+cd Synaptix
+```
+
+### 3. Install Dependencies
+
+Use the package manager and installation instructions applicable to the project.
+
+### 4. Configure Environment
+
+Create your `.env` file and configure the required environment variables.
+
+### 5. Run Application
+
+Follow the project's actual development startup command.
+
+---
+
+## 📂 PROJECT STRUCTURE
+
+```text
+Synaptix/
+│
+├── frontend/
+├── backend/
+├── screenshots/
+├── docs/
+├── tests/
+├── .env.example
+├── .gitignore
+└── README.md
+```
+
+*Update this structure to match the actual repository.*
+
+---
+
+## 🧪 TESTING
+
+Run the project's configured test suite using its appropriate test command.
+
+- Unit Testing
+- Integration Testing
+- API Testing
+- Application Validation
+
+---
+
+## 🔮 FUTURE ROADMAP
+
+- [ ] Improve application performance
+- [ ] Enhance user experience
+- [ ] Expand core functionality
+- [ ] Add advanced capabilities
+- [ ] Improve testing and documentation
+- [ ] Production deployment improvements
+
+---
+
+<div align="center">
+
+## 🌟 PROJECT PHILOSOPHY
+
+**Think Beyond. Build Better. Create Impact.**
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:22D3EE,50:8B5CF6,100:2563EB" width="70%" />
+
+### 👨‍💻 DEVELOPED WITH PASSION
+
+**Dhanush Mangali**
+
+Computer Science Engineering | Software Developer
+
+<br/>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" />
+
+<br/><br/>
+
+**⭐ If you find this project interesting, consider giving it a star!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080D1A,50:312E81,100:0891B2" width="100%" />
+
+</div>
+
